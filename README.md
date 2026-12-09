@@ -38,9 +38,6 @@ Lara_Portfolio/
 ├── style.css
 ├── script.js
 ├── README.md
-│
-└── imagens/
-    └── captura-portfolio.png
 ```
 
 ## Como executar
@@ -49,13 +46,10 @@ Lara_Portfolio/
 2. Abra a pasta no Visual Studio Code.
 3. Abra o arquivo index.html no navegador.
 
-## Captura de tela
-
-![Portfólio Lara Valentim](imagens/captura-portfolio.png)
 
 ## Autora
 
 **Lara Valentim**
 
 GitHub: [laravinhandelly](https://github.com/laravinhandelly)
-site: (em breve)
+site: https://laravinhandelly.github.io/Lara-Valentim---Portf-lio/
